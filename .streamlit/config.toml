@@ -1,0 +1,27 @@
+[theme]
+baseRadius = "8px"
+
+[theme.light]
+primaryColor = "#2B4BC7"
+backgroundColor = "#F5F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2338"
+
+[theme.dark]
+primaryColor = "#8EA6FF"
+backgroundColor = "#0E1328"
+secondaryBackgroundColor = "#19213F"
+textColor = "#E8EBF7"
+
+[theme.light.sidebar]
+backgroundColor = "#14245C"
+secondaryBackgroundColor = "#223579"
+textColor = "#FFFFFF"
+primaryColor = "#8EA6FF"
+
+[theme.dark.sidebar]
+backgroundColor = "#0A0E20"
+textColor = "#FFFFFF"
+
+[browser]
+gatherUsageStats = false

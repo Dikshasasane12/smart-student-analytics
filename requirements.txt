@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+sqlalchemy
+scikit-learn
+plotly
+matplotlib
+seaborn
+joblib
+bcrypt
+python-dotenv
+reportlab
+pytest
