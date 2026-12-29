@@ -48,14 +48,13 @@ python -m pytest
 | MAE | 5.19 |
 | R² | 0.775 |
 | Baseline RMSE (previous exam score) | 9.25 |
-
 ## Limitations
-- The data is synthetic, so results mostly reflect the formula that generated it.
-- Predictions use manually typed values.
-- Teacher pages, assignments and a settings screen are not built yet.
+- The data is synthetic, so prediction results mostly reflect the formula that generated it.
+- "Previous semester average" is the average of all earlier marks in the year.
+- The app is built for local use with SQLite.
 
 ## Screenshots
-_To be added._
-
-## License
-MIT
+![Dashboard](screenshots/dashboard.png)
+![Analytics](screenshots/analytics.png)
+![Predictions](screenshots/predictions.png)
+![Students](screenshots/students.png)
